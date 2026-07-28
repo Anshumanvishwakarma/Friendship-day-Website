@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1.0"/>
+  <meta name="theme-color" content="#0d0118"/>
+  <title>Happy Friendship Day ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+  <style>
+    /* Loading page needs no nav overlay */
+    .loading-page { z-index: 1; }
+    #page-overlay { transition: opacity 0.65s ease; }
+  </style>
+</head>
+<body data-page="loading">
+
+  <!-- Page fade overlay -->
+  <div class="page-overlay" id="page-overlay"></div>
+
+  <!-- ══ LOADING SCREEN ══ -->
+  <div class="loading-page">
+    <canvas id="loading-stars"></canvas>
+    <div class="loading-hearts-container" id="loading-hearts"></div>
+
+    <div class="loading-center">
+
+      <!-- Animated heart -->
+      <div class="loading-heart-wrap">
+        <div class="loading-heart" id="loading-heart">❤️</div>
+        <div class="loading-heart-glow"></div>
+      </div>
+
+      <!-- Title -->
+      <h1 class="loading-title">
+        Happy<br/>
+        <em>Friendship Day</em>
+      </h1>
+
+      <!-- Loading text -->
+      <p class="loading-text">Loading your memories...</p>
+
+      <!-- Progress bar -->
+      <div class="loading-bar-wrap">
+        <div class="loading-bar" id="loading-bar"></div>
+      </div>
+
+      <!-- Percent -->
+      <p class="loading-percent" id="loading-percent">0%</p>
+
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollToPlugin.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

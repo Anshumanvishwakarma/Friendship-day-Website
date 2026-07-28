@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1.0"/>
+  <meta name="description" content="Our Journey — memories made in BGMI ❤️"/>
+  <meta name="theme-color" content="#1a0530"/>
+  <title>Our Journey ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+  <style>
+    /* Cards always visible — GSAP adds entrance animation */
+    .journey-card { opacity: 1; transform: none; }
+    /* Image loading shimmer while base64 injects */
+    .journey-img-wrap { background: linear-gradient(135deg, rgba(91,45,142,0.3), rgba(232,121,160,0.15)); }
+  </style>
+</head>
+<body data-page="journey">
+
+  <!-- Page fade overlay -->
+  <div class="page-overlay" id="page-overlay"></div>
+
+  <!-- ══ PAGE NAV DOTS ══ -->
+  <nav class="page-nav" aria-label="Page navigation">
+    <div class="nav-dots">
+      <span class="nav-dot"        data-page="welcome.html" title="Welcome"></span>
+      <span class="nav-dot active" data-page="journey.html" title="Our Journey"></span>
+      <span class="nav-dot"        data-page="special.html" title="Why You're Special"></span>
+      <span class="nav-dot"        data-page="final.html"   title="Final Message"></span>
+    </div>
+    <span class="nav-label">2 of 4</span>
+  </nav>
+
+  <!-- ══ JOURNEY PAGE ══ -->
+  <main class="journey-page">
+
+    <!-- Background orbs -->
+    <div class="orb-wrap">
+      <div class="journey-bg-orb jorb-1"></div>
+      <div class="journey-bg-orb jorb-2"></div>
+    </div>
+
+    <!-- Section Header -->
+    <div class="section-header" id="journey-header">
+      <p class="section-eyebrow">✦ our story ✦</p>
+      <h1 class="section-title">Our Journey</h1>
+      <div class="section-title-deco">
+        <span></span>
+        <span class="deco-heart">❤️</span>
+        <span></span>
+      </div>
+      <p class="section-subtitle">Every match. Every moment. Every memory.</p>
+    </div>
+
+    <!-- ── Journey Cards ── -->
+    <div class="journey-cards" id="journey-cards">
+
+      <!-- Card 1 -->
+      <div class="journey-card">
+        <div class="journey-card-inner">
+          <div class="journey-img-wrap">
+            <img id="img-card1" alt="A Random Match — Lobby screenshot" class="journey-img" loading="eager"/>
+            <div class="img-glow-overlay"></div>
+          </div>
+          <div class="journey-card-body">
+            <div class="card-number">1</div>
+            <h2 class="card-title">A Random Match</h2>
+            <div class="card-divider"><span></span><span>♡</span><span></span></div>
+            <p class="card-caption">Sometimes, the best people enter our lives in the most unexpected ways.</p>
+            <div class="card-stars">✦ ✦ ✦</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="journey-card card-reverse">
+        <div class="journey-card-inner">
+          <div class="journey-img-wrap">
+            <img id="img-card2" alt="A Simple Hello — White Dress Lobby" class="journey-img" loading="lazy"/>
+            <div class="img-glow-overlay"></div>
+          </div>
+          <div class="journey-card-body">
+            <div class="card-number">2</div>
+            <h2 class="card-title">A Simple Hello</h2>
+            <div class="card-divider"><span></span><span>♡</span><span></span></div>
+            <p class="card-caption">You got that new emote and couldn't wait to show it to me. It was just a small moment, but it became one of my favourite memories.</p>
+            <div class="card-stars">✦ ✦ ✦</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="journey-card">
+        <div class="journey-card-inner">
+          <div class="journey-img-wrap">
+            <img id="img-card3" alt="The Trust — Revive Screenshot" class="journey-img" loading="lazy"/>
+            <div class="img-glow-overlay"></div>
+          </div>
+          <div class="journey-card-body">
+            <div class="card-number">3</div>
+            <h2 class="card-title">The Trust</h2>
+            <div class="card-divider"><span></span><span>♡</span><span></span></div>
+            <p class="card-caption">In every fight, we had each other's back. That's what made us more than just teammates.</p>
+            <div class="card-stars">✦ ✦ ✦</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="journey-card card-reverse">
+        <div class="journey-card-inner">
+          <div class="journey-img-wrap">
+            <img id="img-card4" alt="Endless Laughs — Emote Screenshot" class="journey-img" loading="lazy"/>
+            <div class="img-glow-overlay"></div>
+          </div>
+          <div class="journey-card-body">
+            <div class="card-number">4</div>
+            <h2 class="card-title">Endless Laughs</h2>
+            <div class="card-divider"><span></span><span>♡</span><span></span></div>
+            <p class="card-caption">Not every match was about winning. Some were just about laughing together and making unforgettable memories.</p>
+            <div class="card-stars">✦ ✦ ✦</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="journey-card">
+        <div class="journey-card-inner">
+          <div class="journey-img-wrap">
+            <img id="img-card5" alt="Today — Statue Screenshot" class="journey-img" loading="lazy"/>
+            <div class="img-glow-overlay"></div>
+          </div>
+          <div class="journey-card-body">
+            <div class="card-number">5</div>
+            <h2 class="card-title">Today</h2>
+            <div class="card-divider"><span></span><span>♡</span><span></span></div>
+            <p class="card-caption">No matter how we met, I'm really grateful that one random BGMI match brought you into my life. Happy Friendship Day ❤️</p>
+            <div class="card-stars">✦ ✦ ✦</div>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /.journey-cards -->
+
+    <!-- Bottom Navigation -->
+    <div class="page-bottom-nav">
+      <button class="btn-secondary" onclick="navigateTo('welcome.html')">
+        <span class="btn-icon-span">←</span>
+        <span class="btn-text-span">Back</span>
+      </button>
+      <button class="btn-primary" onclick="navigateTo('special.html')">
+        <span class="btn-text-span">Why You're Special</span>
+        <span class="btn-icon-span">→</span>
+        <span class="btn-ripple-el"></span>
+      </button>
+    </div>
+
+  </main>
+
+  <!-- ① Load embedded image data FIRST (base64 — works on all devices) -->
+  <script src="imgdata.js"></script>
+
+  <!-- ② Inject images immediately -->
+  <script>
+    (function injectImages() {
+      if (!window.IMG_DATA) return;
+      var map = {
+        'img-card1': IMG_DATA.screenshot1,
+        'img-card2': IMG_DATA.screenshot5,
+        'img-card3': IMG_DATA.screenshot2,
+        'img-card4': IMG_DATA.screenshot3,
+        'img-card5': IMG_DATA.screenshot4
+      };
+      Object.keys(map).forEach(function(id) {
+        var el = document.getElementById(id);
+        if (el) el.src = map[id];
+      });
+    })();
+  </script>
+
+  <!-- ③ GSAP animations -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1.0"/>
+  <meta name="description" content="Happy Friendship Day — a final message from the heart ❤️"/>
+  <meta name="theme-color" content="#3d0f6e"/>
+  <title>Happy Friendship Day ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body data-page="final">
+
+  <!-- Page fade overlay -->
+  <div class="page-overlay" id="page-overlay"></div>
+
+  <!-- ══ PAGE NAV DOTS ══ -->
+  <nav class="page-nav" aria-label="Page navigation">
+    <div class="nav-dots">
+      <span class="nav-dot"        data-page="welcome.html" title="Welcome"></span>
+      <span class="nav-dot"        data-page="journey.html" title="Our Journey"></span>
+      <span class="nav-dot"        data-page="special.html" title="Why You're Special"></span>
+      <span class="nav-dot active" data-page="final.html"   title="Final Message"></span>
+    </div>
+    <span class="nav-label">4 of 4</span>
+  </nav>
+
+  <!-- ══ FINAL PAGE ══ -->
+  <section class="final-page">
+
+    <!-- Star canvas -->
+    <canvas id="final-canvas"></canvas>
+
+    <!-- Floating hearts -->
+    <div class="final-hearts-container" id="final-hearts"></div>
+
+    <!-- Background orbs -->
+    <div class="final-orb final-orb-1"></div>
+    <div class="final-orb final-orb-2"></div>
+
+    <!-- ── Final Content ── -->
+    <div class="final-content">
+
+      <!-- Badge -->
+      <div class="final-badge">
+        <span class="badge-dot"></span>
+        <span>Friends today. Best friends forever.</span>
+        <span class="badge-dot"></span>
+      </div>
+
+      <!-- Big pulsing heart -->
+      <div class="final-heart-wrap">
+        <div class="final-heart" id="final-heart">❤️</div>
+        <div class="final-heart-glow"></div>
+      </div>
+
+      <!-- Title -->
+      <h1 class="final-title">
+        Happy<br/>
+        <em>Friendship Day</em>
+      </h1>
+
+      <!-- Letter -->
+      <div class="final-letter">
+        <p>Thank you for every game,</p>
+        <p>every laugh,</p>
+        <p>every conversation,</p>
+        <p>and every memory we created together.</p>
+
+        <div class="letter-divider"></div>
+
+        <p>Maybe we met in a random BGMI match,<br/>but I'm truly grateful that life brought you into mine.</p>
+
+        <div class="letter-divider"></div>
+
+        <p>No matter what happens in the future,<br/>these memories will always have a special place in my heart.</p>
+
+        <div class="letter-divider"></div>
+
+        <p class="letter-sign"><strong>Happy Friendship Day ❤️</strong></p>
+      </div>
+
+      <!-- Navigation buttons -->
+      <div class="page-bottom-nav">
+        <button class="btn-secondary" onclick="navigateTo('special.html')">
+          <span class="btn-icon-span">←</span>
+          <span class="btn-text-span">Back</span>
+        </button>
+        <button class="btn-primary" onclick="navigateTo('welcome.html')">
+          <span class="btn-text-span">Replay Journey</span>
+          <span class="btn-icon-span">↑</span>
+          <span class="btn-ripple-el"></span>
+        </button>
+      </div>
+
+    </div><!-- /.final-content -->
+
+    <!-- Footer -->
+    <div class="final-footer">
+      <p>♡ Made with love, just for you ♡</p>
+    </div>
+
+  </section>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollToPlugin.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
